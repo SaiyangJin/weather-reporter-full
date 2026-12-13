@@ -5,20 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9c499b59-bb4b-4773-8cd9-2f8e9b65fe2d" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/Aspect/ActionLogAspect.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/WeatherApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/config/RestTemplateConfig.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/controller/weatherController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/domain/pojo/Now.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/domain/pojo/Result.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/domain/pojo/Weather.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/service/Impl/WeatherServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/service/WeatherService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/heima/weather/utils/JsonUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/heima/weather/WeatherApplicationTests.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/test/scanner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,7 +22,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/src/main/java/com/heima/weather/controller/weatherController.java" root0="FORCE_HIGHLIGHTING" />
@@ -128,7 +116,8 @@
       <workItem from="1772435999552" duration="828000" />
       <workItem from="1772937095066" duration="473000" />
       <workItem from="1772942214531" duration="5686000" />
-      <workItem from="1772972941014" duration="6104000" />
+      <workItem from="1772972941014" duration="7513000" />
+      <workItem from="1773623873775" duration="10000" />
     </task>
     <servers />
   </component>
